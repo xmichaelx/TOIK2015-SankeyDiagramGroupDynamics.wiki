@@ -1,3 +1,3 @@
 # Useful links
 
-* [http://bost.ocks.org/mike/sankey/ Sankey Diagram in d3]
+* [Sankey Diagram in d3](http://bost.ocks.org/mike/sankey/)
