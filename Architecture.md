@@ -18,5 +18,11 @@ Visualisation of social network dynamics with aid of D3.js library based on Sank
  - visualising entire ensemble of groups at selected range of time
 - for large networks:
  - selecting single group at given time point and showing all groups that contributed to its count and all groups that it has contributed to
-- for short timescales
+- for short timescales:
  - for selected groups showing entire timescale
+- for long timescales:
+ - showing only a portion of entire timescale (selected on a range slider)
+- on visualisation:
+ - clicking on bars representing group time snapshot allows for viewing individuals in group along with their age in the group (do groups persist in time?)
+ - clicking on edges representing flow allows for viewing individuals transferred
+ - edge width is proportional to count of individuals transferred
