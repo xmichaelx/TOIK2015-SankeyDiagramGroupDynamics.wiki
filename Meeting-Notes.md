@@ -3,5 +3,5 @@
 * zrobić wizję projektu
 * przegląd technologii
 
-# 23.04.2015
+# 07.05.2015
 
