@@ -34,6 +34,8 @@ Visualisation of social network dynamics with aid of D3.js library based on Sank
 - ASP.NET MVC 5
 - D3.js
 - Cytoscape.js
+- TypeScript
+- Aurelia for page skeleton
 - Bootstrap for UI
 - possibly other js ui libraries added as they are needed
 
