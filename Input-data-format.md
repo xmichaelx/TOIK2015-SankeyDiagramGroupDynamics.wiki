@@ -7,4 +7,7 @@ Output of an Cfinder run consists of many folders - each for different value of 
 As the purpose of the project is to track graph dynamics in addition to different values of k parameters we will have different graphs for each period of time.
 
 To prepare a valid input for the GroupDynamics webapp we need to:
-1. Select value of k, constant for all periods of time and extract from respective directories **communities** files. After this we need to rename files. Files should have integer names, according to their period (counting from zero). So the earliest view of the graph shold have name "0", next one "1" and so forth.
+
+1. Select value of k, constant for all periods of time and extract from respective directories **communities** files.
+ 
+2. Rename files. Files should have integer names, according to their period (counting from zero). So the earliest view of the graph shold have name "0", next one "1" and so forth.
