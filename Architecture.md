@@ -25,7 +25,6 @@ Visualisation of social network dynamics with aid of D3.js library based on Sank
 - on visualisation:
  - clicking on bars representing group time snapshot allows for viewing individuals in group along with their age in the group (do groups persist in time?) on a separate visualisation
  - clicking on edges representing flow allows for viewing individuals transferred
- - edge width is proportional to count of individuals transferred on a separate visualisation
  - clicking on individual allows for viewing all groups he was participant of on sankey diagram
 
 
@@ -33,11 +32,9 @@ Visualisation of social network dynamics with aid of D3.js library based on Sank
 
 - ASP.NET MVC 5
 - D3.js
-- Cytoscape.js
 - TypeScript
 - Aurelia for page skeleton
 - Bootstrap for UI
-- possibly other js ui libraries added as they are needed
 
 # Similar projects
 
