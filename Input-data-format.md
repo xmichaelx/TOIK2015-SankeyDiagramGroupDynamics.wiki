@@ -11,3 +11,5 @@ To prepare a valid input for the GroupDynamics webapp we need to:
 1. Select value of k, constant for all periods of time and extract from respective directories **communities** files.
  
 2. Rename files. Files should have integer names, according to their period (counting from zero). So the earliest view of the graph shold have name "0", next one "1" and so forth.
+
+After this procedure we should have directory with files ready to be uploaded to webapp.
