@@ -121,8 +121,8 @@ As application compiles to pure JS/HTML/CSS without any dependencies on backend 
 
 # Screenshots
 
-![My Unicorn](docs/screen1.png)
-
+![](https://raw.githubusercontent.com/xmichaelx/TOIK2015-SankeyDiagramGroupDynamics/master/docs/screen1.png)
+![](https://raw.githubusercontent.com/xmichaelx/TOIK2015-SankeyDiagramGroupDynamics/master/docs/screen2.png)
 
 
 
