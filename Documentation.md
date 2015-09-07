@@ -38,9 +38,9 @@ In order to analyze graph dynamics following measures from "An Event-Based Frame
 - split (community splitting and parts of it are present in two or more new communities)
 - continuation (community has a continuation in next time step = identical community exists in next time step)
 
-For precise definitions of used measures (and more measures) please check mentioned publication. Measure where parametrized with kappa value 0.5 (controlling the overlapping of the communities).
+For precise definitions of used measures (and more measures) please check mentioned publication. Measures were parametrized with kappa value 0.5 (controlling the overlapping factor of the communities).
 
-Graph dynamics algorithms were implemented in JavaScript and can be found in worker.js file. Since mentioned measures require a lot of computation they were done in separate worker threads in the browser (more in the technology stack and implementation details).
+Graph dynamics algorithms were implemented in JavaScript and can be found in worker.js file. Since mentioned measures require a lot of computation they were done in separate worker threads in the browser (more in the technology stack).
 
 
 # Intermediate data format
@@ -75,7 +75,7 @@ Visual Studio 2015 was used as IDE for the project as it has excelent TypeScript
 - WebWorkers - for fester computing graph dynamics in background threads without blocking UI
 - Promises - for managing asynchronous code
 
-Application was written mainly in TypeScript with some parts done in pure JS. TypeScript allowed to organize and annotate code with class information. It also provided many improvements over JS and integrated nicely with Aurelia.
+Application was written mainly in TypeScript with minor parts done in pure JS. TypeScript allowed to organize and annotate code with type information. It also provided many improvements over JS syntax and integrated nicely with Aurelia.
 
 Aurelia was the framework used to write the application. It is an alternative to well known Angular.js. Aurelia provides in default bundle:
 
