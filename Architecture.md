@@ -119,10 +119,9 @@ Sankey Diagram is an aggregated approach to this issue and it should yield a bet
 As application compiles to pure JS/HTML/CSS without any dependencies on backend services it can be be run locally or deployed as a website by copying files. Before deployment it is important to make sure that all TypeScripts files were compiled to JS files.
 
 
-Screenshots
+# Screenshots
 
-<wstawić kilka screenshotów>
-
+![My Unicorn](docs/screen1.png)
 
 
 
