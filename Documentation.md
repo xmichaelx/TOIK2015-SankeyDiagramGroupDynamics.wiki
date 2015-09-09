@@ -97,6 +97,8 @@ Aurelia provides ability to inject dependencies via constructor DI and look like
         }
     }
 
+Default scope is singleton, but adding `@transient()` attribute can change the scope so that new instance is created for every injection.
+
 # Application architecture
 
 Application is divided into two main views each realised as an component with its own lifecycle managed by Aurelia:
