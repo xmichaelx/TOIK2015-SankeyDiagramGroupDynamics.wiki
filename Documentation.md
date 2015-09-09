@@ -83,6 +83,19 @@ Aurelia was the framework used to write the application. It is an alternative to
 - dependency injection - Aurelia promotes modular application design, as such modules have their dependencies which are automatically injected by Aurelia, currently only supported injection pattern is constructor injection, by default (which may be confusing for people using other DI mechanisms) injection is done is singleton scope
 - views lifecycle management - aurelia manages life cycle of views, their activation, attaching relavant html and destroing view once it's not used anymore
 
+## Dependency injection in Aurelia 
+
+Aurelia provides ability to inject dependencies via constructor DI and look like this:
+
+    import {inject} from 'aurelia-framework';
+    import {HttpClient} from 'aurelia-fetch-client';
+
+    @inject(HttpClient)
+        export class CustomerDetail{
+        constructor(http){
+            this.http = http;
+        }
+    }
 
 # Application architecture
 
@@ -118,6 +131,5 @@ As application compiles to pure JS/HTML/CSS without any dependencies on backend 
 
 ![](https://raw.githubusercontent.com/xmichaelx/TOIK2015-SankeyDiagramGroupDynamics/master/docs/screen1.png)
 ![](https://raw.githubusercontent.com/xmichaelx/TOIK2015-SankeyDiagramGroupDynamics/master/docs/screen2.png)
-
 
 
