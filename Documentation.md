@@ -110,11 +110,13 @@ As the view names suggest they handle two stages of analysis of graph dynamics.
 
 ## Computing 
 
-Computing takes care of  extracting graph dynamics data from a set of loaded files. After being loaded use can inspect basic properties of loaded community data. After inspection user can press Compute button and begin. Data is parsed from text files and piece of it is transfer to each webworker. When the job is finished option for visualisation of the data is activated.
+Computing takes care of  extracting graph dynamics data from a set of loaded files. After being loaded use can inspect basic properties of loaded community data. After inspection user can press Compute button and begin. Data is parsed from text files and piece of it is transfer to each webworker. When the job is finished option for visualisation of the data is activated. 
 
 ## Visualisation
 
 Visualisation takes computed graph dynamics and transforms them into a graph than can be directly visualised by D3 and sankey diagrams plugin. Whole diagram is created at once. But only small portion of it is extracted and presented to the user. User can then adjust what portion of the graph is visible using range slider. 
+
+## Architecture diagram
 
 
 # Similar projects
